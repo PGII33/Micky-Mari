@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f4f3ef;
+  --color-ink: #111111;
+  --color-accent: #087436;
+}
+
+@theme inline {
+  --font-sans: var(--font-familjen);
+  --font-mono: var(--font-jetbrains);
+}
